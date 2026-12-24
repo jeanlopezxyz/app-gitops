@@ -34,8 +34,8 @@ headlamp:
     watchPlugins: true
   pluginsManager:
     enabled: true
-    baseImage: node:26.13.1-alpine3.24   # node:lts-alpine fijado
-    version: 0.1.1                       # @headlamp-k8s/pluginctl
+    baseImage: node:26.15.1-alpine3.25   # node:lts-alpine fijado
+    version: 0.2.0                       # @headlamp-k8s/pluginctl
     configContent: |
       plugins:
         # El de Prometheus no va aquí: viene dentro de la imagen de Headlamp.
@@ -49,10 +49,10 @@ headlamp:
         # CloudNativePG (editor verificado: el proyecto cloudnative-pg). Clusters,
         # backups y poolers de PostgreSQL. Pide Headlamp >=0.42.
         # https://artifacthub.io/packages/headlamp/cnpg-headlamp-plugin/cnpg-headlamp-plugin
-        # sha256 1061a1ab4b77ed480c72f71cdc6b11d92ddccba15012f2c192ffde9d31fbfeaa
+        # sha256 3de127ee56f232322e9424a211bc8620aee3c8ce12d8548c8e0a294693b65f46
         - name: cnpg
           source: https://artifacthub.io/packages/headlamp/cnpg-headlamp-plugin/cnpg-headlamp-plugin
-          version: 0.1.6
+          version: 1.0.0
         # External Secrets Operator (editor verificado, Beta). ExternalSecrets y
         # SecretStores; la sección queda vacía hasta el laboratorio 3.
         # https://artifacthub.io/packages/headlamp/external-secrets-operator-headlamp-plugin/external-secrets-operator

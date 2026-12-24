@@ -13,7 +13,7 @@ spec:
   sources:
     - repoURL: https://prometheus-community.github.io/helm-charts
       chart: prometheus
-      targetRevision: 29.47.2
+      targetRevision: 31.3.1
       helm:
         releaseName: prometheus
         valueFiles:
@@ -22,7 +22,7 @@ spec:
     # https://argo-cd.readthedocs.io/en/stable/user-guide/helm/
     - repoURL: ghcr.io/grafana-community/helm-charts
       chart: grafana
-      targetRevision: 14.4.1
+      targetRevision: 15.5.4
       helm:
         releaseName: grafana
         valueFiles:

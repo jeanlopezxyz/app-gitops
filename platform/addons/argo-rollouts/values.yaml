@@ -1,4 +1,4 @@
-# Argo Rollouts v1.10.2 (chart argo-rollouts 2.43.12): una réplica del controller,
+# Argo Rollouts v1.11.0 (chart argo-rollouts 2.44.2): una réplica del controller,
 # sin dashboard, requests pequeños para el hub.
 # Chart: https://github.com/argoproj/argo-helm/tree/main/charts/argo-rollouts
 controller:
