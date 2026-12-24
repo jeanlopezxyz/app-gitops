@@ -1,4 +1,4 @@
-# Grafana 13.3 (chart grafana 14.4.1 de grafana-community, OCI), sin persistencia.
+# Grafana 13.4 (chart grafana 15.5.4 de grafana-community, OCI), sin persistencia.
 # Chart: https://github.com/grafana-community/helm-charts/tree/main/charts/grafana
 # La contraseña de admin la generas tú en un Secret (paso 3); nunca en Git.
 admin:
@@ -56,4 +56,4 @@ dashboardProviders:
 dashboards:
   argocd:
     argocd:
-      url: https://raw.githubusercontent.com/argoproj/argo-cd/v3.6.1/examples/dashboard.json
+      url: https://raw.githubusercontent.com/argoproj/argo-cd/v3.6.7/examples/dashboard.json

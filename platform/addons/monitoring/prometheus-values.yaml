@@ -1,4 +1,4 @@
-# Prometheus 3.16 (chart prometheus 29.47.2) solo con el servidor: sin Alertmanager,
+# Prometheus 3.17 (chart prometheus 31.3.1) solo con el servidor: sin Alertmanager,
 # node-exporter, kube-state-metrics ni pushgateway, y de los trabajos de raspado
 # del clúster solo el de cAdvisor, recortado. Raspa Argo CD descubriendo los
 # endpoints de sus Services de métricas, así ve cada réplica del controller.
