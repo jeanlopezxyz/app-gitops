@@ -5,7 +5,7 @@
 nombre: cert-manager
 repoURL: https://charts.jetstack.io
 chart: cert-manager
-version: v1.21.3
+version: v1.22.0
 namespace: cert-manager
 # Tres de sus seis CRD pasan de 256 KiB, el límite del apply del lado del cliente.
 serverSideApply: true

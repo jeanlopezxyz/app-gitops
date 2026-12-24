@@ -7,7 +7,7 @@ apiVersion: kustomize.config.k8s.io/v1beta1
 kind: Kustomization
 namespace: argocd
 resources:
-  - https://raw.githubusercontent.com/argoproj/argo-cd/v3.6.1/manifests/install.yaml
+  - https://raw.githubusercontent.com/argoproj/argo-cd/v3.6.7/manifests/install.yaml
   - argocd-ingressroute.yaml # laboratorio 1, paso 4
 patches:
   - path: argocd-cm.yaml # SSO y admin deshabilitado (laboratorio 3)
