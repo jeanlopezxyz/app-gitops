@@ -8,8 +8,8 @@ metadata:
   name: catalogo-db
 spec:
   instances: 1
-  # Fijada: sin esta línea, CloudNativePG 1.31 crea los clústeres nuevos con PostgreSQL 19.
-  imageName: ghcr.io/cloudnative-pg/postgresql:18.7-system-trixie
+  # Fijada: sin esta línea, el operador elige su versión por defecto y un cambio del operador podría cambiarla.
+  imageName: ghcr.io/cloudnative-pg/postgresql:19.0-system-trixie
   bootstrap:
     initdb:
       database: catalogo
